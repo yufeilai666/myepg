@@ -1207,7 +1207,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | Channel NewsAsia (tbc) | Channel NewsAsia | tbc | 97 | 2026-11-29 00:00:00 至 2026-12-02 00:00:00 | ✅ |
 | 韓國阿里郎 (tbc) | 韓國阿里郎 | tbc | 151 | 2026-11-29 00:00:00 至 2026-12-02 00:00:00 | ✅ |
 | DREAMWORKS (tbc) | DREAMWORKS | tbc | 180 | 2026-11-29 00:20:00 至 2026-12-02 00:20:00 | ✅ |
-| Warner TV (tbc) | Warner TV | tbc | 107 | 2026-11-29 02:40:00 至 2026-12-02 00:50:00 | ❌ |
+| Warner TV (tbc) | Warner TV | tbc | 107 | 2026-11-29 02:40:00 至 2026-12-02 00:50:00 | ✅ |
 | 靖天電影台 (tbc) | 靖天電影台 | tbc | 43 | 2026-11-29 00:30:00 至 2026-12-02 00:25:00 | ✅ |
 | CinemaWorld (tbc) | CinemaWorld | tbc | 46 | 2026-11-29 00:20:00 至 2026-12-02 00:50:00 | ✅ |
 | HBO HD (tbc) | HBO HD | tbc | 89 | 2026-11-29 00:50:00 至 2026-12-02 00:40:00 | ✅ |
