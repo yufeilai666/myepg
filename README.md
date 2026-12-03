@@ -305,7 +305,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | GMA News TV | GMA News TV | huangguatv | 235 | 2026-12-02 00:15:00 至 2026-12-10 00:15:00 | ✅ |
 | TFC | TFC | huangguatv | 227 | 2026-12-02 00:15:00 至 2026-12-10 00:15:00 | ✅ |
 | Sony TV (India) | Sony TV (India) | huangguatv | 197 | 2026-12-02 00:00:00 至 2026-12-10 00:00:00 | ✅ |
-| Sony MAX | Sony MAX | huangguatv | 40 | 2026-12-06 08:00:00 至 2026-12-10 00:27:00 | ✅ |
+| Sony MAX | Sony MAX | huangguatv | 40 | 2026-12-06 08:00:00 至 2026-12-10 00:27:00 | ❌ |
 | Sony SAB | Sony SAB | huangguatv | 434 | 2026-12-02 00:00:00 至 2026-12-10 00:00:00 | ✅ |
 | MTV India | MTV India | huangguatv | 132 | 2026-12-02 00:00:00 至 2026-12-10 00:00:00 | ✅ |
 | COLORS | COLORS | huangguatv | 324 | 2026-12-02 00:00:00 至 2026-12-10 00:00:00 | ✅ |
@@ -1543,7 +1543,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | 广东4K超高清 | 广东4K超高清 | guangdongtv | 50 | 2026-12-02 03:25:00 至 2026-12-04 22:50:00 | ✅ |
 | 广东少儿 | 广东少儿 | guangdongtv | 25 | 2026-12-02 00:00:00 至 2026-12-04 19:10:00 | ✅ |
 | 嘉佳卡通 | 嘉佳卡通 | guangdongtv | 29 | 2026-12-02 00:00:00 至 2026-12-03 22:10:00 | ❌ |
-| 岭南戏曲 | 岭南戏曲 | guangdongtv | 70 | 2026-12-02 01:00:00 至 2026-12-03 23:16:00 | ✅ |
+| 岭南戏曲 | 岭南戏曲 | guangdongtv | 70 | 2026-12-02 01:00:00 至 2026-12-03 23:16:00 | ❌ |
 | 广东移动 | 广东移动 | guangdongtv | 145 | 2026-12-02 00:35:00 至 2026-12-04 23:50:00 | ✅ |
 | CCTV-1 综合 | CCTV-1 综合 | gdct | 128 | 2026-12-02 00:00:00 至 2026-12-05 00:11:50 | ✅ |
 | CCTV-10 科教 | CCTV-10 科教 | gdct | 143 | 2026-12-02 00:00:00 至 2026-12-05 23:59:59 | ✅ |
