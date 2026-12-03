@@ -8,7 +8,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 
 ## 更新信息
 - **节目单名称**: snow_epg.xml
-- **最后更新时间**: 2026-12-03 20:57:42 (UTC+8)
+- **最后更新时间**: 2026-12-03 22:57:46 (UTC+8)
 - **频道总数**: 2134
 
 ## 频道列表
@@ -26,10 +26,10 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | astro QJ (astro) | astro QJ (astro) | epg.pw | 200 | 2026-12-03 00:00:00 至 2026-12-10 00:00:00 | ✅ |
 | Global Trekker (astro) | Global Trekker (astro) | epg.pw | 239 | 2026-12-03 00:40:00 至 2026-12-10 00:10:00 | ✅ |
 | 美亚电影台 (Mod) | 美亚电影台 (Mod) | epg.pw | 97 | 2026-12-03 00:35:00 至 2026-12-10 00:00:00 | ✅ |
-| 千禧经典台 (astro) | 千禧經典台 (astro) | epg.pw | 226 | 2026-12-01 00:55:00 至 2026-12-08 00:55:00 | ✅ |
-| 鳳凰衛視中文台 (astro) | 鳳凰衛視中文台 (astro) | epg.pw | 386 | 2026-11-30 00:03:00 至 2026-12-08 00:03:00 | ✅ |
-| 鳳凰衛視資訊台 (astro) | 鳳凰衛視資訊台 (astro) | epg.pw | 508 | 2026-11-30 00:03:00 至 2026-12-08 00:03:00 | ✅ |
-| 鳳凰衛視香港台 (unifitv) | 鳳凰衛視香港台 (unifitv) | epg.pw | 335 | 2026-12-01 00:03:00 至 2026-12-08 00:03:00 | ✅ |
+| 千禧经典台 (astro) | 千禧經典台 (astro) | epg.pw | 226 | 2026-12-03 00:55:00 至 2026-12-10 00:55:00 | ✅ |
+| 鳳凰衛視中文台 (astro) | 鳳凰衛視中文台 (astro) | epg.pw | 388 | 2026-12-02 00:03:00 至 2026-12-10 00:03:00 | ✅ |
+| 鳳凰衛視資訊台 (astro) | 鳳凰衛視資訊台 (astro) | epg.pw | 508 | 2026-12-02 00:03:00 至 2026-12-10 00:03:00 | ✅ |
+| 鳳凰衛視香港台 (unifitv) | 鳳凰衛視香港台 (unifitv) | epg.pw | 335 | 2026-12-02 00:03:00 至 2026-12-09 00:03:00 | ✅ |
 | LS TIME 龙祥时代 | 龙祥时代 | person | 80 | 2026-12-03 02:00:00 至 2026-12-09 23:05:00 | ✅ |
 | LS TIMES TV | 龙祥频道 (CA) | person | 111 | 2026-12-03 00:15:00 至 2026-12-10 00:00:00 | ✅ |
 | 好莱坞电影台 | 好莱坞电影台 | person | 13 | 2026-12-03 00:45:00 至 2026-12-04 02:45:00 | ✅ |
@@ -305,7 +305,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | GMA News TV | GMA News TV | huangguatv | 235 | 2026-12-02 00:15:00 至 2026-12-10 00:15:00 | ✅ |
 | TFC | TFC | huangguatv | 227 | 2026-12-02 00:15:00 至 2026-12-10 00:15:00 | ✅ |
 | Sony TV (India) | Sony TV (India) | huangguatv | 197 | 2026-12-02 00:00:00 至 2026-12-10 00:00:00 | ✅ |
-| Sony MAX | Sony MAX | huangguatv | 40 | 2026-12-06 08:00:00 至 2026-12-10 00:27:00 | ❌ |
+| Sony MAX | Sony MAX | huangguatv | 40 | 2026-12-06 08:00:00 至 2026-12-10 00:27:00 | ✅ |
 | Sony SAB | Sony SAB | huangguatv | 434 | 2026-12-02 00:00:00 至 2026-12-10 00:00:00 | ✅ |
 | MTV India | MTV India | huangguatv | 132 | 2026-12-02 00:00:00 至 2026-12-10 00:00:00 | ✅ |
 | COLORS | COLORS | huangguatv | 324 | 2026-12-02 00:00:00 至 2026-12-10 00:00:00 | ✅ |
