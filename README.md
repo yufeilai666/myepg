@@ -344,10 +344,10 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | NHK 日本國家電視台 | NHK 日本國家電視台 | macaucable | 0 | 无节目 | ❌ |
 | SPOTV | SPOTV | macaucable | 53 | 2026-12-03 02:00:00 至 2026-12-07 00:00:00 | ✅ |
 | SPOTV 2 | SPOTV 2 | macaucable | 45 | 2026-12-03 01:00:00 至 2026-12-06 23:45:00 | ✅ |
-| 球王台 | 球王台 | macaucable | 23 | 2026-12-03 01:00:00 至 2026-12-04 22:00:00 | ✅ |
-| 球迷台 | 球迷台 | macaucable | 24 | 2026-12-03 01:00:00 至 2026-12-04 22:00:00 | ✅ |
+| 球王台 | 球王台 | macaucable | 23 | 2026-12-03 01:00:00 至 2026-12-04 22:00:00 | ❌ |
+| 球迷台 | 球迷台 | macaucable | 24 | 2026-12-03 01:00:00 至 2026-12-04 22:00:00 | ❌ |
 | 英超1台 | 英超1台 | macaucable | 71 | 2026-12-03 00:00:00 至 2026-12-04 23:30:00 | ✅ |
-| 英超2台 | 英超2台 | macaucable | 24 | 2026-12-03 00:00:00 至 2026-12-04 22:00:00 | ✅ |
+| 英超2台 | 英超2台 | macaucable | 24 | 2026-12-03 00:00:00 至 2026-12-04 22:00:00 | ❌ |
 | Eurosoprt HD | Eurosoprt HD | macaucable | 0 | 无节目 | ❌ |
 | HITS電影台 | HITS電影台 | macaucable | 78 | 2026-12-03 00:45:00 至 2026-12-09 22:45:00 | ✅ |
 | ROCK Entertainme | ROCK Entertainme | macaucable | 0 | 无节目 | ❌ |
