@@ -2,7 +2,7 @@
 
 源: https://github.com/LiuYi0526/IPTVnew/tree/main/TVlogos
 
-共找到 998 个Logo文件
+共找到 999 个Logo文件
 
 | logo名称 | logo链接 |
 |----------|----------|
@@ -411,6 +411,7 @@
 | NHKChinese | <https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/NHKChinese.png> |
 | NHK_BS8K | <https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/Global/NHK_BS8K.png> |
 | NHK_BSP4K | <https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/Global/NHK_BSP4K.png> |
+| NHK_General_TV | <https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/Global/NHK_General_TV.png> |
 | NHK_World-Japan | <https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/Global/NHK_World-Japan.png> |
 | Nanfang | <https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Guangdong/Nanfang.png> |
 | National_Geographic | <https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/Global/National_Geographic.png> |
