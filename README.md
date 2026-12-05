@@ -305,7 +305,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | GMA News TV | GMA News TV | huangguatv | 234 | 2026-12-04 00:15:00 至 2026-12-12 00:15:00 | ✅ |
 | TFC | TFC | huangguatv | 227 | 2026-12-04 00:15:00 至 2026-12-12 09:00:00 | ✅ |
 | Sony TV (India) | Sony TV (India) | huangguatv | 197 | 2026-12-04 00:00:00 至 2026-12-12 00:00:00 | ✅ |
-| Sony MAX | Sony MAX | huangguatv | 63 | 2026-12-06 08:00:00 至 2026-12-12 00:59:00 | ✅ |
+| Sony MAX | Sony MAX | huangguatv | 63 | 2026-12-06 08:00:00 至 2026-12-12 00:59:00 | ❌ |
 | Sony SAB | Sony SAB | huangguatv | 434 | 2026-12-04 00:00:00 至 2026-12-12 00:00:00 | ✅ |
 | MTV India | MTV India | huangguatv | 132 | 2026-12-04 00:00:00 至 2026-12-12 00:00:00 | ✅ |
 | COLORS | COLORS | huangguatv | 324 | 2026-12-04 00:00:00 至 2026-12-12 00:00:00 | ✅ |
