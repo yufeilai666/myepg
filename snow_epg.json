@@ -555,25 +555,25 @@
     "channel_id": "CCTV1 香港",
     "channel_name": "CCTV1 香港",
     "source": "epg.pw",
-    "programme_count": 127,
+    "programme_count": 0,
     "date_range": {
-      "start": "2026-12-11 00:00:00",
-      "end": "2026-12-16 00:00:00"
+      "start": null,
+      "end": null
     },
-    "has_programmes": true,
-    "is_valid": true
+    "has_programmes": false,
+    "is_valid": false
   },
   {
     "channel_id": "CCTV4 香港",
     "channel_name": "CCTV4 香港",
     "source": "epg.pw",
-    "programme_count": 156,
+    "programme_count": 0,
     "date_range": {
-      "start": "2026-12-11 00:40:00",
-      "end": "2026-12-15 00:00:00"
+      "start": null,
+      "end": null
     },
-    "has_programmes": true,
-    "is_valid": true
+    "has_programmes": false,
+    "is_valid": false
   },
   {
     "channel_id": "香港卫视",
@@ -8637,7 +8637,7 @@
       "end": "2026-12-17 00:10:00"
     },
     "has_programmes": true,
-    "is_valid": false
+    "is_valid": true
   },
   {
     "channel_id": "民視無線台 (mod)",
@@ -15951,7 +15951,7 @@
     "channel_id": "CCTV4",
     "channel_name": "CCTV4",
     "source": "tvmao",
-    "programme_count": 84,
+    "programme_count": 88,
     "date_range": {
       "start": "2026-12-12 00:36:00",
       "end": "2026-12-14 00:00:00"
@@ -15963,7 +15963,7 @@
     "channel_id": "CCTV4 欧洲",
     "channel_name": "CCTV4 欧洲",
     "source": "tvmao",
-    "programme_count": 81,
+    "programme_count": 87,
     "date_range": {
       "start": "2026-12-12 00:00:00",
       "end": "2026-12-14 00:00:00"
@@ -15975,7 +15975,7 @@
     "channel_id": "CCTV4 美洲",
     "channel_name": "CCTV4 美洲",
     "source": "tvmao",
-    "programme_count": 89,
+    "programme_count": 97,
     "date_range": {
       "start": "2026-12-12 00:00:00",
       "end": "2026-12-14 00:00:00"
@@ -16047,9 +16047,9 @@
     "channel_id": "CCTV9",
     "channel_name": "CCTV9",
     "source": "tvmao",
-    "programme_count": 56,
+    "programme_count": 59,
     "date_range": {
-      "start": "2026-12-12 00:31:00",
+      "start": "2026-12-12 00:21:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -16107,7 +16107,7 @@
     "channel_id": "CCTV14",
     "channel_name": "CCTV14",
     "source": "tvmao",
-    "programme_count": 36,
+    "programme_count": 47,
     "date_range": {
       "start": "2026-12-12 00:32:00",
       "end": "2026-12-14 00:00:00"
@@ -16155,9 +16155,9 @@
     "channel_id": "CCTV4K",
     "channel_name": "CCTV4K",
     "source": "tvmao",
-    "programme_count": 77,
+    "programme_count": 76,
     "date_range": {
-      "start": "2026-12-12 00:00:00",
+      "start": "2026-12-12 06:00:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -16167,7 +16167,7 @@
     "channel_id": "CGTN",
     "channel_name": "CGTN",
     "source": "tvmao",
-    "programme_count": 85,
+    "programme_count": 94,
     "date_range": {
       "start": "2026-12-12 00:00:00",
       "end": "2026-12-14 00:00:00"
@@ -16251,7 +16251,7 @@
     "channel_id": "北京卫视",
     "channel_name": "北京卫视",
     "source": "tvmao",
-    "programme_count": 76,
+    "programme_count": 73,
     "date_range": {
       "start": "2026-12-12 00:27:00",
       "end": "2026-12-14 00:00:00"
@@ -16263,7 +16263,7 @@
     "channel_id": "卡酷少儿",
     "channel_name": "卡酷少儿",
     "source": "tvmao",
-    "programme_count": 134,
+    "programme_count": 133,
     "date_range": {
       "start": "2026-12-12 00:23:00",
       "end": "2026-12-14 00:00:00"
@@ -16275,9 +16275,9 @@
     "channel_id": "重庆卫视",
     "channel_name": "重庆卫视",
     "source": "tvmao",
-    "programme_count": 78,
+    "programme_count": 73,
     "date_range": {
-      "start": "2026-12-12 00:20:00",
+      "start": "2026-12-12 01:28:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -16299,9 +16299,9 @@
     "channel_id": "厦门卫视",
     "channel_name": "厦门卫视",
     "source": "tvmao",
-    "programme_count": 55,
+    "programme_count": 67,
     "date_range": {
-      "start": "2026-12-12 01:00:00",
+      "start": "2026-12-12 00:10:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -16311,9 +16311,9 @@
     "channel_id": "甘肃卫视",
     "channel_name": "甘肃卫视",
     "source": "tvmao",
-    "programme_count": 115,
+    "programme_count": 111,
     "date_range": {
-      "start": "2026-12-12 00:06:00",
+      "start": "2026-12-12 00:00:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -16335,7 +16335,7 @@
     "channel_id": "深圳卫视",
     "channel_name": "深圳卫视",
     "source": "tvmao",
-    "programme_count": 143,
+    "programme_count": 155,
     "date_range": {
       "start": "2026-12-12 00:00:00",
       "end": "2026-12-14 00:00:00"
@@ -16359,7 +16359,7 @@
     "channel_id": "贵州卫视",
     "channel_name": "贵州卫视",
     "source": "tvmao",
-    "programme_count": 85,
+    "programme_count": 79,
     "date_range": {
       "start": "2026-12-12 00:00:00",
       "end": "2026-12-14 00:00:00"
@@ -16371,7 +16371,7 @@
     "channel_id": "海南卫视",
     "channel_name": "海南卫视",
     "source": "tvmao",
-    "programme_count": 75,
+    "programme_count": 67,
     "date_range": {
       "start": "2026-12-12 00:16:00",
       "end": "2026-12-14 00:00:00"
@@ -16457,7 +16457,7 @@
     "source": "tvmao",
     "programme_count": 60,
     "date_range": {
-      "start": "2026-12-12 00:50:00",
+      "start": "2026-12-12 00:44:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -16491,7 +16491,7 @@
     "channel_id": "辽宁卫视",
     "channel_name": "辽宁卫视",
     "source": "tvmao",
-    "programme_count": 68,
+    "programme_count": 67,
     "date_range": {
       "start": "2026-12-12 00:05:00",
       "end": "2026-12-14 00:00:00"
@@ -16515,9 +16515,9 @@
     "channel_id": "宁夏卫视",
     "channel_name": "宁夏卫视",
     "source": "tvmao",
-    "programme_count": 81,
+    "programme_count": 84,
     "date_range": {
-      "start": "2026-12-12 00:55:00",
+      "start": "2026-12-12 00:02:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -16551,7 +16551,7 @@
     "channel_id": "东方卫视",
     "channel_name": "东方卫视",
     "source": "tvmao",
-    "programme_count": 88,
+    "programme_count": 84,
     "date_range": {
       "start": "2026-12-12 00:42:00",
       "end": "2026-12-14 00:00:00"
@@ -16575,7 +16575,7 @@
     "channel_id": "陕西卫视",
     "channel_name": "陕西卫视",
     "source": "tvmao",
-    "programme_count": 62,
+    "programme_count": 57,
     "date_range": {
       "start": "2026-12-12 00:27:00",
       "end": "2026-12-14 00:00:00"
@@ -16587,7 +16587,7 @@
     "channel_id": "四川卫视",
     "channel_name": "四川卫视",
     "source": "tvmao",
-    "programme_count": 73,
+    "programme_count": 72,
     "date_range": {
       "start": "2026-12-12 00:37:00",
       "end": "2026-12-14 00:00:00"
@@ -16599,9 +16599,9 @@
     "channel_id": "天津卫视",
     "channel_name": "天津卫视",
     "source": "tvmao",
-    "programme_count": 58,
+    "programme_count": 60,
     "date_range": {
-      "start": "2026-12-12 00:10:00",
+      "start": "2026-12-12 00:20:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -16611,7 +16611,7 @@
     "channel_id": "新疆卫视",
     "channel_name": "新疆卫视",
     "source": "tvmao",
-    "programme_count": 73,
+    "programme_count": 71,
     "date_range": {
       "start": "2026-12-12 00:25:00",
       "end": "2026-12-14 00:00:00"
@@ -16623,9 +16623,9 @@
     "channel_id": "云南卫视",
     "channel_name": "云南卫视",
     "source": "tvmao",
-    "programme_count": 66,
+    "programme_count": 63,
     "date_range": {
-      "start": "2026-12-12 00:36:00",
+      "start": "2026-12-12 00:18:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -16635,7 +16635,7 @@
     "channel_id": "浙江卫视",
     "channel_name": "浙江卫视",
     "source": "tvmao",
-    "programme_count": 65,
+    "programme_count": 64,
     "date_range": {
       "start": "2026-12-12 00:34:00",
       "end": "2026-12-14 00:00:00"
@@ -16671,7 +16671,7 @@
     "channel_id": "西藏卫视",
     "channel_name": "西藏卫视",
     "source": "tvmao",
-    "programme_count": 106,
+    "programme_count": 101,
     "date_range": {
       "start": "2026-12-12 00:15:00",
       "end": "2026-12-14 00:00:00"
@@ -16707,7 +16707,7 @@
     "channel_id": "海峡卫视",
     "channel_name": "海峡卫视",
     "source": "tvmao",
-    "programme_count": 60,
+    "programme_count": 87,
     "date_range": {
       "start": "2026-12-12 00:00:00",
       "end": "2026-12-14 00:00:00"
@@ -16827,9 +16827,9 @@
     "channel_id": "怀旧剧场",
     "channel_name": "怀旧剧场",
     "source": "tvmao",
-    "programme_count": 38,
+    "programme_count": 34,
     "date_range": {
-      "start": "2026-12-12 00:19:00",
+      "start": "2026-12-12 08:01:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -16851,7 +16851,7 @@
     "channel_id": "女性时尚",
     "channel_name": "女性时尚",
     "source": "tvmao",
-    "programme_count": 49,
+    "programme_count": 48,
     "date_range": {
       "start": "2026-12-12 00:35:00",
       "end": "2026-12-14 00:00:00"
@@ -17055,10 +17055,10 @@
     "channel_id": "快乐垂钓",
     "channel_name": "快乐垂钓",
     "source": "tvmao",
-    "programme_count": 20,
+    "programme_count": 40,
     "date_range": {
       "start": "2026-12-12 00:00:00",
-      "end": "2026-12-13 00:00:00"
+      "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -17079,7 +17079,7 @@
     "channel_id": "CETV1",
     "channel_name": "CETV1",
     "source": "tvmao",
-    "programme_count": 165,
+    "programme_count": 163,
     "date_range": {
       "start": "2026-12-12 00:00:00",
       "end": "2026-12-14 00:00:00"
@@ -17151,7 +17151,7 @@
     "channel_id": "CHC影迷电影",
     "channel_name": "CHC影迷电影",
     "source": "tvmao",
-    "programme_count": 30,
+    "programme_count": 31,
     "date_range": {
       "start": "2026-12-12 01:40:00",
       "end": "2026-12-14 00:00:00"
@@ -17247,9 +17247,9 @@
     "channel_id": "中华特产",
     "channel_name": "中华特产",
     "source": "tvmao",
-    "programme_count": 134,
+    "programme_count": 105,
     "date_range": {
-      "start": "2026-12-12 00:00:00",
+      "start": "2026-12-12 11:10:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -17379,9 +17379,9 @@
     "channel_id": "SITV欢笑剧场",
     "channel_name": "SITV欢笑剧场",
     "source": "tvmao",
-    "programme_count": 66,
+    "programme_count": 65,
     "date_range": {
-      "start": "2026-12-12 00:05:00",
+      "start": "2026-12-12 00:37:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -17739,9 +17739,9 @@
     "channel_id": "SITV魅力足球",
     "channel_name": "SITV魅力足球",
     "source": "tvmao",
-    "programme_count": 38,
+    "programme_count": 29,
     "date_range": {
-      "start": "2026-12-12 01:15:00",
+      "start": "2026-12-12 13:05:00",
       "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
@@ -17763,10 +17763,10 @@
     "channel_id": "上海新闻综合",
     "channel_name": "上海新闻综合",
     "source": "tvmao",
-    "programme_count": 24,
+    "programme_count": 49,
     "date_range": {
       "start": "2026-12-12 05:32:00",
-      "end": "2026-12-13 00:00:00"
+      "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -17775,10 +17775,10 @@
     "channel_id": "第一财经",
     "channel_name": "第一财经",
     "source": "tvmao",
-    "programme_count": 37,
+    "programme_count": 70,
     "date_range": {
       "start": "2026-12-12 00:00:00",
-      "end": "2026-12-13 00:00:00"
+      "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -17787,10 +17787,22 @@
     "channel_id": "东方影视",
     "channel_name": "东方影视",
     "source": "tvmao",
-    "programme_count": 22,
+    "programme_count": 45,
     "date_range": {
       "start": "2026-12-12 00:47:00",
-      "end": "2026-12-13 00:00:00"
+      "end": "2026-12-14 00:00:00"
+    },
+    "has_programmes": true,
+    "is_valid": true
+  },
+  {
+    "channel_id": "五星体育",
+    "channel_name": "五星体育",
+    "source": "tvmao",
+    "programme_count": 71,
+    "date_range": {
+      "start": "2026-12-12 00:52:00",
+      "end": "2026-12-14 00:00:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -17892,7 +17904,7 @@
     "is_valid": true
   },
   {
-    "channel_id": "五星体育",
+    "channel_id": "五星体育 (2)",
     "channel_name": "五星体育",
     "source": "kankannews",
     "programme_count": 74,
@@ -18375,10 +18387,10 @@
     "channel_id": "CCTV-1 综合",
     "channel_name": "CCTV-1 综合",
     "source": "gdct",
-    "programme_count": 107,
+    "programme_count": 147,
     "date_range": {
       "start": "2026-12-11 01:09:50",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18387,10 +18399,10 @@
     "channel_id": "CCTV-10 科教",
     "channel_name": "CCTV-10 科教",
     "source": "gdct",
-    "programme_count": 117,
+    "programme_count": 157,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18399,10 +18411,10 @@
     "channel_id": "CCTV-11 戏曲",
     "channel_name": "CCTV-11 戏曲",
     "source": "gdct",
-    "programme_count": 66,
+    "programme_count": 91,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18411,10 +18423,10 @@
     "channel_id": "CCTV-12 社会与法",
     "channel_name": "CCTV-12 社会与法",
     "source": "gdct",
-    "programme_count": 97,
+    "programme_count": 130,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18423,10 +18435,10 @@
     "channel_id": "CCTV-13 新闻",
     "channel_name": "CCTV-13 新闻",
     "source": "gdct",
-    "programme_count": 114,
+    "programme_count": 152,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18435,10 +18447,10 @@
     "channel_id": "CCTV-14 少儿",
     "channel_name": "CCTV-14 少儿",
     "source": "gdct",
-    "programme_count": 63,
+    "programme_count": 88,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18447,10 +18459,10 @@
     "channel_id": "CCTV-15 音乐",
     "channel_name": "CCTV-15 音乐",
     "source": "gdct",
-    "programme_count": 56,
+    "programme_count": 75,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18471,10 +18483,10 @@
     "channel_id": "CCTV-17 农业农村",
     "channel_name": "CCTV-17 农业 农村",
     "source": "gdct",
-    "programme_count": 97,
+    "programme_count": 135,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18483,10 +18495,10 @@
     "channel_id": "CCTV-2 财经",
     "channel_name": "CCTV-2 财经",
     "source": "gdct",
-    "programme_count": 124,
+    "programme_count": 167,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18495,10 +18507,10 @@
     "channel_id": "CCTV-3 综艺",
     "channel_name": "CCTV-3 综艺",
     "source": "gdct",
-    "programme_count": 66,
+    "programme_count": 89,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18507,10 +18519,10 @@
     "channel_id": "CCTV-4 中文国际",
     "channel_name": "CCTV-4 中文国际",
     "source": "gdct",
-    "programme_count": 128,
+    "programme_count": 174,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18543,10 +18555,10 @@
     "channel_id": "CCTV-4K",
     "channel_name": "CCTV-4K",
     "source": "gdct",
-    "programme_count": 114,
+    "programme_count": 164,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18567,10 +18579,10 @@
     "channel_id": "CCTV-5+ 体育赛事",
     "channel_name": "CCTV-5+ 体育赛事",
     "source": "gdct",
-    "programme_count": 65,
+    "programme_count": 84,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18579,10 +18591,10 @@
     "channel_id": "CCTV-6 电影",
     "channel_name": "CCTV-6 电影",
     "source": "gdct",
-    "programme_count": 98,
+    "programme_count": 129,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18591,10 +18603,10 @@
     "channel_id": "CCTV-7 国防军事",
     "channel_name": "CCTV-7 国防 军事",
     "source": "gdct",
-    "programme_count": 98,
+    "programme_count": 136,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18603,10 +18615,10 @@
     "channel_id": "CCTV-8 电视剧",
     "channel_name": "CCTV-8 电视剧",
     "source": "gdct",
-    "programme_count": 119,
+    "programme_count": 159,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18615,10 +18627,10 @@
     "channel_id": "CCTV-9 记录",
     "channel_name": "CCTV-9 记录",
     "source": "gdct",
-    "programme_count": 89,
+    "programme_count": 118,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18627,10 +18639,10 @@
     "channel_id": "CCTV-世界地理",
     "channel_name": "CCTV-世界地理",
     "source": "gdct",
-    "programme_count": 133,
+    "programme_count": 172,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18639,10 +18651,10 @@
     "channel_id": "CCTV-兵器科技",
     "channel_name": "CCTV-兵器科技",
     "source": "gdct",
-    "programme_count": 74,
+    "programme_count": 100,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18651,10 +18663,10 @@
     "channel_id": "CCTV-卫生健康",
     "channel_name": "CCTV-卫生健康",
     "source": "gdct",
-    "programme_count": 140,
+    "programme_count": 181,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18663,10 +18675,10 @@
     "channel_id": "CCTV-央视台球",
     "channel_name": "CCTV-央视台球",
     "source": "gdct",
-    "programme_count": 72,
+    "programme_count": 92,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18675,10 +18687,10 @@
     "channel_id": "CCTV-央视文化精品",
     "channel_name": "CCTV-央视文化精品",
     "source": "gdct",
-    "programme_count": 81,
+    "programme_count": 111,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18699,10 +18711,10 @@
     "channel_id": "CCTV-女性时尚",
     "channel_name": "CCTV-女性时尚",
     "source": "gdct",
-    "programme_count": 80,
+    "programme_count": 106,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18711,10 +18723,10 @@
     "channel_id": "CCTV-怀旧剧场",
     "channel_name": "CCTV-怀旧剧场",
     "source": "gdct",
-    "programme_count": 63,
+    "programme_count": 84,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18723,10 +18735,10 @@
     "channel_id": "CCTV-电视指南",
     "channel_name": "CCTV-电视指南",
     "source": "gdct",
-    "programme_count": 205,
+    "programme_count": 275,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18735,10 +18747,10 @@
     "channel_id": "CCTV-第一剧场",
     "channel_name": "CCTV-第一剧场",
     "source": "gdct",
-    "programme_count": 68,
+    "programme_count": 92,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18747,10 +18759,10 @@
     "channel_id": "CCTV-风云剧场",
     "channel_name": "CCTV-风云剧场",
     "source": "gdct",
-    "programme_count": 69,
+    "programme_count": 92,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18759,10 +18771,10 @@
     "channel_id": "CCTV-风云音乐",
     "channel_name": "CCTV-风云音乐",
     "source": "gdct",
-    "programme_count": 68,
+    "programme_count": 90,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18771,10 +18783,10 @@
     "channel_id": "CCTV-高尔夫网球",
     "channel_name": "CCTV-高尔夫网球",
     "source": "gdct",
-    "programme_count": 51,
+    "programme_count": 68,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18783,10 +18795,10 @@
     "channel_id": "CETV-1",
     "channel_name": "CETV-1",
     "source": "gdct",
-    "programme_count": 181,
+    "programme_count": 240,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18795,10 +18807,10 @@
     "channel_id": "CETV-2",
     "channel_name": "CETV2",
     "source": "gdct",
-    "programme_count": 164,
+    "programme_count": 223,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18807,10 +18819,10 @@
     "channel_id": "CETV-4",
     "channel_name": "CETV4",
     "source": "gdct",
-    "programme_count": 137,
+    "programme_count": 189,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18819,10 +18831,10 @@
     "channel_id": "东莞新闻综合",
     "channel_name": "东莞新闻综合",
     "source": "gdct",
-    "programme_count": 87,
+    "programme_count": 116,
     "date_range": {
       "start": "2026-12-11 06:59:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18831,10 +18843,10 @@
     "channel_id": "中山综合",
     "channel_name": "中山综合",
     "source": "gdct",
-    "programme_count": 68,
+    "programme_count": 90,
     "date_range": {
       "start": "2026-12-11 07:02:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18843,10 +18855,10 @@
     "channel_id": "云浮综合",
     "channel_name": "云浮综合",
     "source": "gdct",
-    "programme_count": 78,
+    "programme_count": 105,
     "date_range": {
       "start": "2026-12-11 07:30:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18855,10 +18867,10 @@
     "channel_id": "佛山南海",
     "channel_name": "佛山南海",
     "source": "gdct",
-    "programme_count": 38,
+    "programme_count": 52,
     "date_range": {
       "start": "2026-12-11 07:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18867,10 +18879,10 @@
     "channel_id": "佛山城市生活",
     "channel_name": "佛山城市生活",
     "source": "gdct",
-    "programme_count": 78,
+    "programme_count": 107,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18879,10 +18891,10 @@
     "channel_id": "佛山综合",
     "channel_name": "佛山综合",
     "source": "gdct",
-    "programme_count": 46,
+    "programme_count": 60,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18891,10 +18903,10 @@
     "channel_id": "佛山顺德",
     "channel_name": "佛山顺德",
     "source": "gdct",
-    "programme_count": 55,
+    "programme_count": 73,
     "date_range": {
       "start": "2026-12-11 07:30:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18903,10 +18915,10 @@
     "channel_id": "广州南国都市4K",
     "channel_name": "广州南国都市4K",
     "source": "gdct",
-    "programme_count": 88,
+    "programme_count": 118,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18915,10 +18927,10 @@
     "channel_id": "广州新闻",
     "channel_name": "广州新闻",
     "source": "gdct",
-    "programme_count": 143,
+    "programme_count": 190,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18927,10 +18939,10 @@
     "channel_id": "广州综合",
     "channel_name": "广州综合",
     "source": "gdct",
-    "programme_count": 96,
+    "programme_count": 127,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18939,10 +18951,10 @@
     "channel_id": "惠州综合",
     "channel_name": "惠州综合",
     "source": "gdct",
-    "programme_count": 124,
+    "programme_count": 166,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18951,10 +18963,10 @@
     "channel_id": "惠州都市生活",
     "channel_name": "惠州都市生活",
     "source": "gdct",
-    "programme_count": 96,
+    "programme_count": 128,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18963,10 +18975,10 @@
     "channel_id": "揭阳综合",
     "channel_name": "揭阳综合",
     "source": "gdct",
-    "programme_count": 90,
+    "programme_count": 118,
     "date_range": {
       "start": "2026-12-11 07:50:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18975,10 +18987,10 @@
     "channel_id": "梅州客家生活",
     "channel_name": "梅州客家生活",
     "source": "gdct",
-    "programme_count": 89,
+    "programme_count": 121,
     "date_range": {
       "start": "2026-12-11 07:30:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18987,10 +18999,10 @@
     "channel_id": "梅州综合",
     "channel_name": "梅州综合",
     "source": "gdct",
-    "programme_count": 85,
+    "programme_count": 113,
     "date_range": {
       "start": "2026-12-11 07:30:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -18999,10 +19011,10 @@
     "channel_id": "汕头新闻综合",
     "channel_name": "汕头新闻综合",
     "source": "gdct",
-    "programme_count": 144,
+    "programme_count": 212,
     "date_range": {
       "start": "2026-12-11 08:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19011,10 +19023,10 @@
     "channel_id": "汕头经济生活",
     "channel_name": "汕头经济生活",
     "source": "gdct",
-    "programme_count": 132,
+    "programme_count": 196,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19023,10 +19035,10 @@
     "channel_id": "汕尾新闻综合",
     "channel_name": "汕尾新闻综合",
     "source": "gdct",
-    "programme_count": 37,
+    "programme_count": 49,
     "date_range": {
       "start": "2026-12-11 09:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19035,10 +19047,10 @@
     "channel_id": "江门综合",
     "channel_name": "江门综合",
     "source": "gdct",
-    "programme_count": 60,
+    "programme_count": 80,
     "date_range": {
       "start": "2026-12-11 07:01:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19047,10 +19059,10 @@
     "channel_id": "河源综合",
     "channel_name": "河源综合",
     "source": "gdct",
-    "programme_count": 60,
+    "programme_count": 80,
     "date_range": {
       "start": "2026-12-11 10:30:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19059,10 +19071,10 @@
     "channel_id": "深圳少儿",
     "channel_name": "深圳少儿",
     "source": "gdct",
-    "programme_count": 202,
+    "programme_count": 230,
     "date_range": {
-      "start": "2026-12-11 15:59:00",
-      "end": "2026-12-14 00:34:00"
+      "start": "2026-12-11 21:54:00",
+      "end": "2026-12-14 23:59:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19071,10 +19083,10 @@
     "channel_id": "深圳电视剧",
     "channel_name": "深圳电视剧",
     "source": "gdct",
-    "programme_count": 85,
+    "programme_count": 118,
     "date_range": {
       "start": "2026-12-11 00:07:00",
-      "end": "2026-12-14 00:30:00"
+      "end": "2026-12-14 23:59:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19083,10 +19095,10 @@
     "channel_id": "深圳都市",
     "channel_name": "深圳都市",
     "source": "gdct",
-    "programme_count": 110,
+    "programme_count": 151,
     "date_range": {
       "start": "2026-12-11 00:14:00",
-      "end": "2026-12-14 00:10:00"
+      "end": "2026-12-14 23:59:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19095,10 +19107,10 @@
     "channel_id": "深圳龙岗",
     "channel_name": "深圳龙岗",
     "source": "gdct",
-    "programme_count": 75,
+    "programme_count": 100,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 00:00:00"
+      "end": "2026-12-15 00:00:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19107,10 +19119,10 @@
     "channel_id": "清远新闻综合",
     "channel_name": "清远新闻综合",
     "source": "gdct",
-    "programme_count": 131,
+    "programme_count": 174,
     "date_range": {
       "start": "2026-12-11 03:40:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19119,10 +19131,10 @@
     "channel_id": "湛江新闻综合",
     "channel_name": "湛江新闻综合",
     "source": "gdct",
-    "programme_count": 58,
+    "programme_count": 78,
     "date_range": {
       "start": "2026-12-11 07:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19131,10 +19143,10 @@
     "channel_id": "潮州民生",
     "channel_name": "潮州民生",
     "source": "gdct",
-    "programme_count": 74,
+    "programme_count": 100,
     "date_range": {
       "start": "2026-12-11 00:15:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19143,10 +19155,10 @@
     "channel_id": "潮州综合",
     "channel_name": "潮州综合",
     "source": "gdct",
-    "programme_count": 70,
+    "programme_count": 92,
     "date_range": {
       "start": "2026-12-11 00:20:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19155,10 +19167,10 @@
     "channel_id": "珠海",
     "channel_name": "珠海",
     "source": "gdct",
-    "programme_count": 83,
+    "programme_count": 110,
     "date_range": {
       "start": "2026-12-11 00:40:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19169,8 +19181,8 @@
     "source": "gdct",
     "programme_count": 74,
     "date_range": {
-      "start": "2026-12-11 13:10:00",
-      "end": "2026-12-14 00:00:00"
+      "start": "2026-12-11 22:00:00",
+      "end": "2026-12-14 23:59:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19179,10 +19191,10 @@
     "channel_id": "睛彩竞技",
     "channel_name": "睛彩竞技",
     "source": "gdct",
-    "programme_count": 79,
+    "programme_count": 86,
     "date_range": {
-      "start": "2026-12-11 15:05:00",
-      "end": "2026-12-14 00:00:00"
+      "start": "2026-12-11 20:35:00",
+      "end": "2026-12-14 23:59:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19191,10 +19203,10 @@
     "channel_id": "睛彩篮球",
     "channel_name": "睛彩篮球",
     "source": "gdct",
-    "programme_count": 56,
+    "programme_count": 62,
     "date_range": {
-      "start": "2026-12-11 15:10:00",
-      "end": "2026-12-14 00:10:00"
+      "start": "2026-12-11 21:50:00",
+      "end": "2026-12-14 23:59:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19203,10 +19215,10 @@
     "channel_id": "睛彩青少",
     "channel_name": "睛彩青少",
     "source": "gdct",
-    "programme_count": 67,
+    "programme_count": 77,
     "date_range": {
-      "start": "2026-12-11 14:30:00",
-      "end": "2026-12-14 00:01:00"
+      "start": "2026-12-11 22:00:00",
+      "end": "2026-12-14 23:59:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19215,10 +19227,10 @@
     "channel_id": "肇庆新闻综合",
     "channel_name": "肇庆新闻综合",
     "source": "gdct",
-    "programme_count": 82,
+    "programme_count": 109,
     "date_range": {
       "start": "2026-12-11 07:02:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19227,10 +19239,10 @@
     "channel_id": "茂名综合",
     "channel_name": "茂名综合",
     "source": "gdct",
-    "programme_count": 83,
+    "programme_count": 111,
     "date_range": {
       "start": "2026-12-11 08:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19239,10 +19251,10 @@
     "channel_id": "阳江-1",
     "channel_name": "阳江-1",
     "source": "gdct",
-    "programme_count": 61,
+    "programme_count": 84,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19251,10 +19263,10 @@
     "channel_id": "韶关新闻综合",
     "channel_name": "韶关新闻综合",
     "source": "gdct",
-    "programme_count": 89,
+    "programme_count": 118,
     "date_range": {
       "start": "2026-12-11 08:10:00",
-      "end": "2026-12-13 23:59:59"
+      "end": "2026-12-14 23:59:59"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19503,10 +19515,10 @@
     "channel_id": "睛彩天下",
     "channel_name": "睛彩天下",
     "source": "hebeiiptv",
-    "programme_count": 101,
+    "programme_count": 119,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 02:01:00"
+      "end": "2026-12-14 14:07:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19515,10 +19527,10 @@
     "channel_id": "石家庄新闻综合",
     "channel_name": "石家庄新闻综合",
     "source": "hebeiiptv",
-    "programme_count": 111,
+    "programme_count": 130,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 05:52:00"
+      "end": "2026-12-14 16:30:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19527,10 +19539,10 @@
     "channel_id": "石家庄城市服务",
     "channel_name": "石家庄城市服务",
     "source": "hebeiiptv",
-    "programme_count": 119,
+    "programme_count": 138,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:00:00"
+      "end": "2026-12-14 16:10:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19539,10 +19551,10 @@
     "channel_id": "石家庄文化娱乐",
     "channel_name": "石家庄文化娱乐",
     "source": "hebeiiptv",
-    "programme_count": 106,
+    "programme_count": 120,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:00:00"
+      "end": "2026-12-14 13:50:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19551,10 +19563,10 @@
     "channel_id": "承德新闻综合",
     "channel_name": "承德新闻综合",
     "source": "hebeiiptv",
-    "programme_count": 115,
+    "programme_count": 130,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:00:00"
+      "end": "2026-12-14 13:55:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19563,10 +19575,10 @@
     "channel_id": "承德旅游文化",
     "channel_name": "承德旅游文化",
     "source": "hebeiiptv",
-    "programme_count": 104,
+    "programme_count": 120,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:00:00"
+      "end": "2026-12-14 13:55:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19575,10 +19587,10 @@
     "channel_id": "张家口新闻综合",
     "channel_name": "张家口新闻综合",
     "source": "hebeiiptv",
-    "programme_count": 104,
+    "programme_count": 119,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:59:00"
+      "end": "2026-12-14 14:10:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19587,10 +19599,10 @@
     "channel_id": "张家口公共",
     "channel_name": "张家口公共",
     "source": "hebeiiptv",
-    "programme_count": 164,
+    "programme_count": 184,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:59:00"
+      "end": "2026-12-14 13:45:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19599,10 +19611,10 @@
     "channel_id": "秦皇岛新闻综合",
     "channel_name": "秦皇岛新闻综合",
     "source": "hebeiiptv",
-    "programme_count": 124,
+    "programme_count": 139,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 05:10:00"
+      "end": "2026-12-14 13:54:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19611,10 +19623,10 @@
     "channel_id": "秦皇岛民生",
     "channel_name": "秦皇岛民生",
     "source": "hebeiiptv",
-    "programme_count": 127,
+    "programme_count": 145,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 05:05:00"
+      "end": "2026-12-14 13:34:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19623,10 +19635,10 @@
     "channel_id": "唐山新闻综合",
     "channel_name": "唐山新闻综合",
     "source": "hebeiiptv",
-    "programme_count": 70,
+    "programme_count": 78,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:45:00"
+      "end": "2026-12-14 14:30:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19635,10 +19647,10 @@
     "channel_id": "唐山生活服务",
     "channel_name": "唐山生活服务",
     "source": "hebeiiptv",
-    "programme_count": 58,
+    "programme_count": 64,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 07:31:00"
+      "end": "2026-12-14 14:24:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19647,10 +19659,10 @@
     "channel_id": "唐山影视",
     "channel_name": "唐山影视",
     "source": "hebeiiptv",
-    "programme_count": 61,
+    "programme_count": 70,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 07:00:00"
+      "end": "2026-12-14 15:50:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19659,10 +19671,10 @@
     "channel_id": "唐山公共",
     "channel_name": "唐山公共",
     "source": "hebeiiptv",
-    "programme_count": 49,
+    "programme_count": 52,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 07:00:00"
+      "end": "2026-12-14 14:40:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19671,10 +19683,10 @@
     "channel_id": "廊坊新闻",
     "channel_name": "廊坊新闻",
     "source": "hebeiiptv",
-    "programme_count": 106,
+    "programme_count": 122,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:00:00"
+      "end": "2026-12-14 17:00:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19683,10 +19695,10 @@
     "channel_id": "廊坊公共",
     "channel_name": "廊坊公共",
     "source": "hebeiiptv",
-    "programme_count": 142,
+    "programme_count": 164,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:00:00"
+      "end": "2026-12-14 14:00:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19695,10 +19707,10 @@
     "channel_id": "沧州新闻综合",
     "channel_name": "沧州新闻综合",
     "source": "hebeiiptv",
-    "programme_count": 217,
+    "programme_count": 245,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:25:00"
+      "end": "2026-12-14 13:34:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19707,10 +19719,10 @@
     "channel_id": "沧州公共",
     "channel_name": "沧州公共",
     "source": "hebeiiptv",
-    "programme_count": 214,
+    "programme_count": 241,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:33:00"
+      "end": "2026-12-14 13:33:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19719,10 +19731,10 @@
     "channel_id": "沧州影视娱乐",
     "channel_name": "沧州影视娱乐",
     "source": "hebeiiptv",
-    "programme_count": 220,
+    "programme_count": 251,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:25:00"
+      "end": "2026-12-14 13:45:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19731,10 +19743,10 @@
     "channel_id": "保定新闻综合",
     "channel_name": "保定新闻综合",
     "source": "hebeiiptv",
-    "programme_count": 94,
+    "programme_count": 109,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 05:58:00"
+      "end": "2026-12-14 13:40:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19743,10 +19755,10 @@
     "channel_id": "保定民生",
     "channel_name": "保定民生",
     "source": "hebeiiptv",
-    "programme_count": 166,
+    "programme_count": 188,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:00:00"
+      "end": "2026-12-14 13:40:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19755,10 +19767,10 @@
     "channel_id": "衡水新闻综合",
     "channel_name": "衡水新闻综合",
     "source": "hebeiiptv",
-    "programme_count": 97,
+    "programme_count": 107,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 07:00:00"
+      "end": "2026-12-14 14:04:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19767,10 +19779,10 @@
     "channel_id": "衡水经济科教",
     "channel_name": "衡水经济科教",
     "source": "hebeiiptv",
-    "programme_count": 84,
+    "programme_count": 91,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 07:40:00"
+      "end": "2026-12-14 13:55:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19779,10 +19791,10 @@
     "channel_id": "邢台综合",
     "channel_name": "邢台综合",
     "source": "hebeiiptv",
-    "programme_count": 94,
+    "programme_count": 107,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:29:00"
+      "end": "2026-12-14 13:42:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19791,10 +19803,10 @@
     "channel_id": "邢台城市生活",
     "channel_name": "邢台城市生活",
     "source": "hebeiiptv",
-    "programme_count": 129,
+    "programme_count": 142,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:55:00"
+      "end": "2026-12-14 14:15:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19803,10 +19815,10 @@
     "channel_id": "邯郸新闻综合",
     "channel_name": "邯郸新闻综合",
     "source": "hebeiiptv",
-    "programme_count": 77,
+    "programme_count": 87,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:30:00"
+      "end": "2026-12-14 17:20:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19815,10 +19827,10 @@
     "channel_id": "邯郸公共",
     "channel_name": "邯郸公共",
     "source": "hebeiiptv",
-    "programme_count": 81,
+    "programme_count": 91,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:30:00"
+      "end": "2026-12-14 17:25:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -19827,10 +19839,10 @@
     "channel_id": "邯郸科技教育",
     "channel_name": "邯郸科技教育",
     "source": "hebeiiptv",
-    "programme_count": 83,
+    "programme_count": 94,
     "date_range": {
       "start": "2026-12-11 00:00:00",
-      "end": "2026-12-14 06:30:00"
+      "end": "2026-12-14 13:49:00"
     },
     "has_programmes": true,
     "is_valid": true
