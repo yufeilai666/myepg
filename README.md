@@ -347,9 +347,9 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | SPOTV | SPOTV | macaucable | 48 | 2026-12-17 01:00:00 至 2026-12-20 23:55:00 | ✅ |
 | SPOTV 2 | SPOTV 2 | macaucable | 45 | 2026-12-17 00:30:00 至 2026-12-21 00:55:00 | ✅ |
 | 球王台 | 球王台 | macaucable | 0 | 无节目 | ❌ |
-| 球迷台 | 球迷台 | macaucable | 23 | 2026-12-17 00:00:00 至 2026-12-18 22:00:00 | ✅ |
+| 球迷台 | 球迷台 | macaucable | 23 | 2026-12-17 00:00:00 至 2026-12-18 22:00:00 | ❌ |
 | 英超1台 | 英超1台 | macaucable | 61 | 2026-12-17 00:00:00 至 2026-12-18 23:30:00 | ✅ |
-| 英超2台 | 英超2台 | macaucable | 23 | 2026-12-17 00:00:00 至 2026-12-18 22:00:00 | ✅ |
+| 英超2台 | 英超2台 | macaucable | 23 | 2026-12-17 00:00:00 至 2026-12-18 22:00:00 | ❌ |
 | Eurosoprt HD | Eurosoprt HD | macaucable | 0 | 无节目 | ❌ |
 | HITS電影台 | HITS電影台 | macaucable | 77 | 2026-12-17 00:30:00 至 2026-12-23 23:45:00 | ✅ |
 | ROCK Entertainme | ROCK Entertainme | macaucable | 0 | 无节目 | ❌ |
