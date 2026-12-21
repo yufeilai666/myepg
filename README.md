@@ -944,7 +944,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | Global Trekker (3) | Global Trekker (hami) | hami | 130 | 2026-12-17 23:55:00 至 2026-12-22 00:30:00 | ❌ |
 | Global Trekker(免費) | Global Trekker(免費) (hami) | hami | 130 | 2026-12-17 23:55:00 至 2026-12-22 00:30:00 | ❌ |
 | Hami WBC1台 | Hami WBC1台 (hami) | hami | 4 | 2026-12-18 00:00:00 至 2026-12-21 23:59:59 | ❌ |
-| Hami大聯盟1台 | Hami大聯盟1台 (hami) | hami | 30 | 2026-12-17 23:18:50 至 2026-12-22 03:35:29 | ✅ |
+| Hami大聯盟1台 | Hami大聯盟1台 (hami) | hami | 30 | 2026-12-17 23:18:50 至 2026-12-22 03:35:29 | ❌ |
 | Hami大聯盟2台 | Hami大聯盟2台 (hami) | hami | 31 | 2026-12-17 21:34:39 至 2026-12-22 00:58:20 | ❌ |
 | Hami熱播台 | Hami熱播台 (hami) | hami | 10 | 2026-12-18 00:00:00 至 2026-12-21 23:59:59 | ❌ |
 | Hami熱播台(免費) | Hami熱播台(免費) (hami) | hami | 9 | 2026-12-18 00:00:00 至 2026-12-20 23:59:59 | ❌ |
