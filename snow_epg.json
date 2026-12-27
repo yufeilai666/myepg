@@ -168,6 +168,18 @@
     "is_valid": true
   },
   {
+    "channel_id": "千禧经典台 (astro)",
+    "channel_name": "千禧經典台 (astro)",
+    "source": "epg.pw",
+    "programme_count": 226,
+    "date_range": {
+      "start": "2026-12-27 00:10:00",
+      "end": "2027-01-03 00:10:00"
+    },
+    "has_programmes": true,
+    "is_valid": true
+  },
+  {
     "channel_id": "美亚电影台 (Mod)",
     "channel_name": "美亚电影台 (Mod)",
     "source": "epg.pw",
@@ -183,10 +195,10 @@
     "channel_id": "鳳凰衛視中文台 (astro)",
     "channel_name": "鳳凰衛視中文台 (astro)",
     "source": "epg.pw",
-    "programme_count": 387,
+    "programme_count": 388,
     "date_range": {
-      "start": "2026-12-25 00:03:00",
-      "end": "2027-01-02 00:03:00"
+      "start": "2026-12-26 00:03:00",
+      "end": "2027-01-03 00:03:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -195,10 +207,22 @@
     "channel_id": "鳳凰衛視資訊台 (astro)",
     "channel_name": "鳳凰衛視資訊台 (astro)",
     "source": "epg.pw",
-    "programme_count": 508,
+    "programme_count": 510,
     "date_range": {
-      "start": "2026-12-25 00:03:00",
-      "end": "2027-01-02 00:03:00"
+      "start": "2026-12-26 00:03:00",
+      "end": "2027-01-03 00:03:00"
+    },
+    "has_programmes": true,
+    "is_valid": true
+  },
+  {
+    "channel_id": "鳳凰衛視香港台 (unifitv)",
+    "channel_name": "鳳凰衛視香港台 (unifitv)",
+    "source": "epg.pw",
+    "programme_count": 255,
+    "date_range": {
+      "start": "2026-12-26 00:03:00",
+      "end": "2026-12-31 23:33:00"
     },
     "has_programmes": true,
     "is_valid": true
@@ -537,7 +561,7 @@
       "end": "2026-12-31 00:00:00"
     },
     "has_programmes": true,
-    "is_valid": false
+    "is_valid": true
   },
   {
     "channel_id": "CCTV4 香港",
@@ -549,7 +573,7 @@
       "end": "2026-12-30 00:00:00"
     },
     "has_programmes": true,
-    "is_valid": false
+    "is_valid": true
   },
   {
     "channel_id": "香港卫视",
@@ -18381,7 +18405,7 @@
       "end": "2026-12-27 22:45:00"
     },
     "has_programmes": true,
-    "is_valid": true
+    "is_valid": false
   },
   {
     "channel_id": "广东4K超高清",
@@ -26817,7 +26841,7 @@
       "end": "2026-12-27 22:30:00"
     },
     "has_programmes": true,
-    "is_valid": true
+    "is_valid": false
   },
   {
     "channel_id": "FM94.9包头综合广播",
