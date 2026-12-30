@@ -1734,7 +1734,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | CGTN西班牙语频道 | CGTN西班牙语频道 | LiuYi0526 | 192 | 2026-12-29 00:00:00 至 2027-01-01 00:00:00 | ✅ |
 | CGTN纪录频道 | CGTN外语纪录频道 | LiuYi0526 | 144 | 2026-12-29 00:00:00 至 2026-12-31 23:57:00 | ✅ |
 | CCTV+ Channel 1 | CCTV+ Channel 1 | LiuYi0526 | 0 | 无节目 | ❌ |
-| CCTV+ Channel 2 | CCTV+ Channel 2 | LiuYi0526 | 1 | 2026-12-30 15:00:00 至 2026-12-30 16:00:00 | ✅ |
+| CCTV+ Channel 2 | CCTV+ Channel 2 | LiuYi0526 | 1 | 2026-12-30 15:00:00 至 2026-12-30 16:00:00 | ❌ |
 | CCTV+ Channel 3 | CCTV+ Channel 3 | LiuYi0526 | 0 | 无节目 | ❌ |
 | CCTV+ Channel 4 | CCTV+ Channel 4 | LiuYi0526 | 0 | 无节目 | ❌ |
 | 江西卫视 (2) | 江西卫视-高清 | LiuYi0526 | 91 | 2026-12-29 00:36:00 至 2027-01-01 01:15:00 | ✅ |
@@ -1889,7 +1889,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | iHOT爱体育 | iHOT爱体育 | erw | 20 | 2026-12-30 00:00:00 至 2026-12-30 17:34:00 | ✅ |
 | iHOT爱历史 | iHOT爱历史 | erw | 26 | 2026-12-30 00:00:00 至 2026-12-30 17:22:00 | ✅ |
 | iHOT爱喜剧 | iHOT爱喜剧 | erw | 17 | 2026-12-30 00:00:00 至 2026-12-30 23:59:59 | ✅ |
-| iHOT爱旅行 | iHOT爱旅行 | erw | 21 | 2026-12-30 00:00:00 至 2026-12-30 12:58:00 | ✅ |
+| iHOT爱旅行 | iHOT爱旅行 | erw | 21 | 2026-12-30 00:00:00 至 2026-12-30 12:58:00 | ❌ |
 | iHOT爱浪漫 | iHOT爱浪漫 | erw | 17 | 2026-12-30 00:00:00 至 2026-12-30 23:59:59 | ✅ |
 | iHOT爱科学 | iHOT爱科学 | erw | 5 | 2026-12-30 00:00:00 至 2026-12-30 02:40:00 | ❌ |
 | iHOT爱科幻 | iHOT爱科幻 | erw | 16 | 2026-12-30 00:00:00 至 2026-12-30 23:59:59 | ✅ |
