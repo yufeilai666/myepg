@@ -348,7 +348,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | 鳳凰衛視資訊台 (2) | 鳳凰衛視資訊台 | macaucable | 444 | 2026-12-30 00:00:00 至 2027-01-06 00:00:00 | ✅ |
 | NHK 日本國家電視台 | NHK 日本國家電視台 | macaucable | 0 | 无节目 | ❌ |
 | SPOTV | SPOTV | macaucable | 102 | 2026-12-30 00:00:00 至 2027-01-05 23:00:00 | ✅ |
-| SPOTV 2 | SPOTV 2 | macaucable | 52 | 2027-01-01 01:30:00 至 2027-01-06 00:00:00 | ✅ |
+| SPOTV 2 | SPOTV 2 | macaucable | 52 | 2027-01-01 01:30:00 至 2027-01-06 00:00:00 | ❌ |
 | 球王台 | 球王台 | macaucable | 92 | 2026-12-30 00:00:00 至 2027-01-06 00:00:00 | ✅ |
 | 球迷台 | 球迷台 | macaucable | 87 | 2026-12-30 00:00:00 至 2027-01-06 00:00:00 | ✅ |
 | 英超1台 | 英超1台 | macaucable | 240 | 2026-12-30 00:00:00 至 2027-01-06 00:00:00 | ✅ |
@@ -801,7 +801,7 @@ https://raw.githubusercontent.com/yufeilai666/myepg/main/snow_epg.xml.gz
 | 罪案偵緝頻道 (mod) | 罪案偵緝頻道 (mod) | mod | 200 | 2026-12-31 00:25:00 至 2027-01-06 23:35:00 | ✅ |
 | BBC Lifestyle Channel (mod) | BBC Lifestyle Channel (mod) | mod | 193 | 2026-12-31 00:15:00 至 2027-01-06 23:20:00 | ✅ |
 | INULTRA (mod) | INULTRA (mod) | mod | 266 | 2026-12-31 00:22:00 至 2027-01-06 23:51:00 | ✅ |
-| PET CLUB TV HD (mod) | PET CLUB TV HD (mod) | mod | 26 | 2026-12-31 00:00:00 至 2026-12-31 23:00:00 | ✅ |
+| PET CLUB TV HD (mod) | PET CLUB TV HD (mod) | mod | 26 | 2026-12-31 00:00:00 至 2026-12-31 23:00:00 | ❌ |
 | LUXE TV Channel (mod) | LUXE TV Channel (mod) | mod | 273 | 2026-12-31 00:00:00 至 2027-01-06 23:30:00 | ✅ |
 | Lifetime (mod) | Lifetime (mod) | mod | 188 | 2026-12-31 00:05:00 至 2027-01-06 23:35:00 | ✅ |
 | KLT-靖天國際台 (mod) | KLT-靖天國際台 (mod) | mod | 185 | 2026-12-31 00:00:00 至 2027-01-03 23:30:00 | ✅ |
